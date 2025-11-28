@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_color">
+
+    <!-- Top App Bar -->
+    <LinearLayout
+        android:id="@+id/appBar"
+        android:layout_width="match_parent"
+        android:layout_height="79dp"
+        android:background="@color/secondary_color"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏆"
+            android:textSize="25sp"
+            android:layout_marginStart="85dp"
+            android:layout_marginEnd="10dp"
+            android:textColor="@android:color/white"/>
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_new_win"
+            android:textColor="@android:color/white"
+            android:textSize="25dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Content -->
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/appBar"
+        android:layout_above="@+id/bottomNavigation">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Log Your Win! 🎉"
+                android:layout_marginStart="99dp"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/Black"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="11dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Every small step counts"
+                android:layout_marginStart="75dp"
+                android:textSize="20sp"
+                android:textColor="@color/Black"
+                android:layout_marginTop="0dp"
+                android:layout_marginBottom="19dp"/>
+
+            <!-- Section: Choose Category -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/choose_category"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/Black"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="19dp"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnCategoryWork"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/category_button_selected"
+                    android:gravity="center"
+                    android:text="📚 Study"
+                    android:textColor="@color/white"
+                    android:textSize="17sp"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:id="@+id/btnCategoryPersonal"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/category_button_background"
+                    android:gravity="center"
+                    android:text="💪 Health"
+                    android:textColor="@color/Black"
+                    android:textSize="17sp"
+                    android:padding="8dp" />
+            </LinearLayout>
+
+
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:id="@+id/btnCategoryWork"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/category_button_background"
+                    android:gravity="center"
+                    android:text="💼 Work"
+                    android:textColor="@color/Black"
+                    android:textSize="17sp"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:id="@+id/btnCategoryPersonal"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/category_button_background"
+                    android:gravity="center"
+                    android:text="😊 Personal"
+                    android:textColor="@color/Black"
+                    android:textSize="17sp"
+                    android:padding="8dp" />
+            </LinearLayout>
+
+            <!-- Describe your win -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="20dp"
+                android:text="@string/describe_win"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/Black" />
+
+            <!-- Multiline input (rounded card style) -->
+            <EditText
+                android:id="@+id/etWinDescription"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:background="@drawable/edit_text_multiline_background"
+                android:gravity="top|start"
+                android:hint="@string/win_placeholder"
+                android:inputType="textMultiLine|textCapSentences"
+                android:padding="16dp"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="94dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/primary_color"
+        android:elevation="10dp"
+        android:orientation="horizontal"
+        android:paddingTop="6dp">
+
+        <!-- Home -->
+        <LinearLayout
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_home" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_home"
+                android:textSize="13sp"
+                android:textColor="@color/Black" />
+        </LinearLayout>
+
+        <!-- Add Win -->
+        <LinearLayout
+            android:id="@+id/navAddWin"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_add_win" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_add_win"
+                android:textSize="13sp"
+                android:textColor="@color/secondary_color" />
+        </LinearLayout>
+
+        <!-- History -->
+        <LinearLayout
+            android:id="@+id/navHistory"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_history" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_history"
+                android:textSize="13sp"
+                android:textColor="@color/Black" />
+        </LinearLayout>
+
+        <!-- Profile -->
+        <LinearLayout
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_profile" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_profile"
+                android:textSize="13sp"
+                android:textColor="@color/Black" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

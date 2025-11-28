@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MicroWins</string>
+    <string name="app_subtitle">Celebrate Every Small Victory</string>
+    <string name="app_motto">Track • Celebrate • Achieve</string>
+
+    <!-- Login & Signup -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="login">Log In</string>
+    <string name="signup">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="already_have_account">Already have an account? Log In</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_back">Welcome back,</string>
+    <string name="this_week">This Week</string>
+    <string name="streak">Streak</string>
+    <string name="total_wins">Total Wins</string>
+    <string name="add_win">Add Win</string>
+    <string name="progress">Progress</string>
+    <string name="goals">Goals</string>
+    <string name="settings">Settings</string>
+
+    <!-- Add Win Screen -->
+    <string name="add_new_win">Add New Win</string>
+    <string name="choose_category">Choose Category:</string>
+    <string name="category_study">Study</string>
+    <string name="category_health">Health</string>
+    <string name="category_work">Work</string>
+    <string name="category_personal">Personal</string>
+    <string name="describe_win">Describe Your Win:</string>
+    <string name="win_placeholder">What did you accomplish today? Even small wins count! 🎉</string>
+    <string name="celebrate_win">🎉 Celebrate This Win!</string>
+
+    <!-- Progress Screen -->
+    <string name="your_progress">Your Progress</string>
+    <string name="weekly_goal_progress">Weekly Goal Progress</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="days_in_row">Days in a row! 🔥</string>
+    <string name="win_score_month">Win Score This Month</string>
+    <string name="from_last_month">+12% from last month 📈</string>
+
+    <!-- History Screen -->
+    <string name="recent_wins">Recent Wins</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <!-- Profile Screen -->
+    <string name="profile">Profile</string>
+    <string name="achievements">Achievements</string>
+    <string name="account_settings">Account Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="about">About</string>
+    <string name="logout">Logout</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add_win">Add Win</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Sample Win Data -->
+    <string name="sample_win_1">Completed morning workout routine</string>
+    <string name="sample_win_2">Finished chapter 3 of math textbook</string>
+    <string name="sample_win_3">Called mom and had a great conversation</string>
+    <string name="sample_win_4">Organized my desk workspace</string>
+    <string name="sample_win_5">Woke up early without snoozing</string>
+</resources>
